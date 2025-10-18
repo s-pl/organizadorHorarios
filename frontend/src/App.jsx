@@ -41,7 +41,7 @@ function App() {
               </div>
               <div>
                 <h1 className="text-2xl font-bold text-gray-900">
-                  Sistema de Horarios - El Rincón
+                  Organizador de Horarios
                 </h1>
                 <p className="text-sm text-gray-500">
                   Gestión inteligente de horarios escolares
@@ -50,7 +50,7 @@ function App() {
             </div>
             <div className="flex items-center gap-2 text-sm text-gray-600">
               <Clock className="h-4 w-4" />
-              <span>Instituto con +1000 alumnos</span>
+              <span>Sistema Profesional</span>
             </div>
           </div>
         </div>
@@ -134,7 +134,7 @@ function App() {
         <div className="container mx-auto px-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-gray-600">
-              © 2024 Instituto El Rincón - Sistema de Gestión de Horarios
+              © 2024 Organizador de Horarios - Sistema de Gestión de Horarios
             </p>
             <p className="text-xs text-gray-500">
               Powered by React + Vite + Shadcn UI

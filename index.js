@@ -435,7 +435,7 @@ const mostrarEstadisticas = (horario, results) => {
  * Función principal que ejecuta el generador de horarios
  */
 const main = () => {
-  console.log("\n🎓 GENERADOR DE HORARIOS - EL RINCÓN\n");
+  console.log("\n🎓 ORGANIZADOR DE HORARIOS\n");
 
   // 1. Cargar datos
   console.log("📁 Cargando datos...");

@@ -1,0 +1,175 @@
+================================================================================
+  ORGANIZADOR DE HORARIOS
+  Guía de Inicio Rápido
+================================================================================
+
+🚀 PASOS PARA INICIAR EL SISTEMA:
+
+1. VERIFICAR INSTALACIÓN
+   ----------------------
+   Ejecuta en la terminal:
+
+   npm run verificar
+
+   Esto comprobará que todo está correctamente instalado.
+
+
+2. INICIAR EL BACKEND (Terminal 1)
+   --------------------------------
+   Abre una terminal y ejecuta:
+
+   npm run dev
+
+   Verás el mensaje:
+   "🎓 SISTEMA DE HORARIOS - EL RINCÓN"
+   "🌐 Servidor corriendo en: http://localhost:3001"
+
+   ✅ ¡DEJA ESTA TERMINAL ABIERTA!
+
+
+3. INICIAR EL FRONTEND (Terminal 2)
+   ---------------------------------
+   Abre OTRA terminal (nueva ventana) y ejecuta:
+
+   npm run dev:frontend
+
+   Verás:
+   "➜  Local:   http://localhost:5173/"
+
+   ✅ ¡DEJA ESTA TERMINAL ABIERTA TAMBIÉN!
+
+
+4. ABRIR EN EL NAVEGADOR
+   ----------------------
+   Abre tu navegador en:
+
+   http://localhost:5173
+
+   ✅ ¡Listo! Ya puedes usar el sistema.
+
+
+================================================================================
+  USO DEL SISTEMA
+================================================================================
+
+PASO A PASO:
+
+1. Ve a la pestaña "Profesores"
+   - Clic en "Nuevo Profesor"
+   - Completa: ID, Nombre
+   - Marca las horas donde NO está disponible (rojo)
+   - Guardar
+
+2. Ve a la pestaña "Asignaturas"
+   - Clic en "Nueva Asignatura"
+   - Completa: ID, Nombre, Profesor
+   - Guardar
+
+3. Ve a la pestaña "Grupos"
+   - Clic en "Nuevo Grupo"
+   - Completa: ID, Tamaño (número de alumnos)
+   - Selecciona las asignaturas que cursará
+   - Guardar
+
+4. Ve a la pestaña "Aulas"
+   - Clic en "Nueva Aula"
+   - Completa: ID, Capacidad
+   - Guardar
+
+5. Ve a la pestaña "Generar"
+   - Clic en "Generar Horario"
+   - Espera unos segundos
+   - ¡Verás el horario creado!
+
+6. Ve a la pestaña "Horarios"
+   - Visualiza el horario en tabla
+   - Puedes filtrar por grupo
+   - Exportar a CSV o JSON
+   - Imprimir
+
+
+================================================================================
+  DATOS DE EJEMPLO
+================================================================================
+
+El sistema ya viene con datos de ejemplo:
+- 3 Profesores
+- 3 Asignaturas
+- 2 Grupos (2A y 2B)
+- 2 Aulas
+- 6 Horas (0-5)
+
+Puedes probar generar un horario inmediatamente:
+1. Ve a "Generar"
+2. Clic en "Generar Horario"
+3. Ve a "Horarios" para ver el resultado
+
+
+================================================================================
+  COMANDOS ÚTILES
+================================================================================
+
+npm run verificar         → Verificar que todo está bien
+npm run dev              → Iniciar backend
+npm run dev:frontend     → Iniciar frontend
+npm start                → Generar horario por consola (sin interfaz)
+npm run build:frontend   → Construir para producción
+
+
+================================================================================
+  SOLUCIÓN DE PROBLEMAS
+================================================================================
+
+❌ ERROR: "Cannot find module"
+   SOLUCIÓN: npm install
+
+❌ ERROR: "Port already in use"
+   SOLUCIÓN: Cierra otras aplicaciones que usen el puerto
+   O cambia el puerto en server.js línea 12
+
+❌ ERROR: El frontend no carga
+   SOLUCIÓN:
+   - Verifica que el backend esté corriendo (Terminal 1)
+   - Verifica que el frontend esté corriendo (Terminal 2)
+   - Refresca el navegador (Ctrl + F5)
+
+❌ ERROR: "No se encontró una solución factible"
+   SOLUCIÓN:
+   - Añade más aulas
+   - Reduce horas no disponibles de profesores
+   - Aumenta capacidad de aulas
+
+
+================================================================================
+  DOCUMENTACIÓN COMPLETA
+================================================================================
+
+Para más información, consulta:
+
+- INSTRUCCIONES.md    → Guía completa paso a paso
+- README.md           → Documentación técnica
+- QUICK_START.md      → Inicio en 5 minutos
+- ARCHITECTURE.md     → Detalles técnicos y arquitectura
+- RESUMEN.md          → Resumen ejecutivo del proyecto
+
+
+================================================================================
+  CONTACTO Y AYUDA
+================================================================================
+
+Si necesitas ayuda:
+1. Lee las guías en los archivos .md
+2. Ejecuta: npm run verificar
+3. Revisa los logs en las terminales
+4. Abre la consola del navegador (F12) para ver errores
+
+
+================================================================================
+
+¡ÉXITO! 🎉
+
+Tu sistema está listo para generar horarios optimizados automáticamente.
+
+Desarrollado con ❤️ - Organizador de Horarios
+
+================================================================================

@@ -1,5 +1,11 @@
 import { useState, useEffect } from "react";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import {
   BookOpen,
@@ -9,7 +15,7 @@ import {
   Clock,
   TrendingUp,
   AlertCircle,
-  CheckCircle
+  CheckCircle,
 } from "lucide-react";
 
 const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
@@ -19,7 +25,7 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
     grupos: 0,
     aulas: 0,
     horas: 0,
-    totalClases: 0
+    totalClases: 0,
   });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -31,17 +37,17 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
   const cargarEstadisticas = async () => {
     try {
       setLoading(true);
-      const response = await fetch('/api/estadisticas');
+      const response = await fetch("/api/estadisticas");
 
       if (!response.ok) {
-        throw new Error('Error al cargar estadísticas');
+        throw new Error("Error al cargar estadísticas");
       }
 
       const data = await response.json();
       setStats(data);
       setError(null);
     } catch (err) {
-      console.error('Error:', err);
+      console.error("Error:", err);
       setError(err.message);
       // Datos de ejemplo para desarrollo
       setStats({
@@ -50,7 +56,7 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
         grupos: 2,
         aulas: 2,
         horas: 6,
-        totalClases: 6
+        totalClases: 6,
       });
     } finally {
       setLoading(false);
@@ -100,7 +106,9 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
           <CardHeader>
             <div className="flex items-center gap-2">
               <AlertCircle className="h-5 w-5 text-amber-600" />
-              <CardTitle className="text-amber-900">Modo de desarrollo</CardTitle>
+              <CardTitle className="text-amber-900">
+                Modo de desarrollo
+              </CardTitle>
             </div>
           </CardHeader>
           <CardContent>
@@ -166,15 +174,12 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
               Generar Horario
             </CardTitle>
             <CardDescription>
-              Crea automáticamente un horario optimizado basado en las restricciones configuradas
+              Crea automáticamente un horario optimizado basado en las
+              restricciones configuradas
             </CardDescription>
           </CardHeader>
           <CardContent>
-            <Button
-              onClick={onNavigateToGenerate}
-              className="w-full"
-              size="lg"
-            >
+            <Button onClick={onNavigateToGenerate} className="w-full" size="lg">
               Ir a Generador de Horarios
             </Button>
           </CardContent>
@@ -198,7 +203,10 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
             <div className="flex items-center justify-between text-sm">
               <span className="text-gray-600">Datos cargados:</span>
               <span className="font-semibold text-gray-900">
-                {stats.asignaturas + stats.profesores + stats.grupos + stats.aulas}
+                {stats.asignaturas +
+                  stats.profesores +
+                  stats.grupos +
+                  stats.aulas}
               </span>
             </div>
             <div className="flex items-center justify-between text-sm">
@@ -226,7 +234,8 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
               <div>
                 <p className="font-medium text-gray-900">Configurar Datos</p>
                 <p className="text-sm text-gray-600">
-                  Añade asignaturas, profesores, grupos y aulas en las pestañas correspondientes
+                  Añade asignaturas, profesores, grupos y aulas en las pestañas
+                  correspondientes
                 </p>
               </div>
             </li>
@@ -235,7 +244,9 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
                 2
               </span>
               <div>
-                <p className="font-medium text-gray-900">Definir Restricciones</p>
+                <p className="font-medium text-gray-900">
+                  Definir Restricciones
+                </p>
                 <p className="text-sm text-gray-600">
                   Establece la disponibilidad de profesores y capacidad de aulas
                 </p>
@@ -248,7 +259,8 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
               <div>
                 <p className="font-medium text-gray-900">Generar Horario</p>
                 <p className="text-sm text-gray-600">
-                  Usa el algoritmo de optimización para crear el horario automáticamente
+                  Usa el algoritmo de optimización para crear el horario
+                  automáticamente
                 </p>
               </div>
             </li>
@@ -257,7 +269,9 @@ const Dashboard = ({ onNavigateToGenerate, datosActualizados }) => {
                 4
               </span>
               <div>
-                <p className="font-medium text-gray-900">Visualizar y Exportar</p>
+                <p className="font-medium text-gray-900">
+                  Visualizar y Exportar
+                </p>
                 <p className="text-sm text-gray-600">
                   Revisa el horario generado y expórtalo en el formato deseado
                 </p>

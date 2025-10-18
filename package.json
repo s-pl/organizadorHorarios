@@ -1,15 +1,30 @@
 {
-  "name": "horarios-elrincon",
+  "name": "organizadorHorarios",
   "version": "1.0.0",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node server.js",
+    "start": "node index.js",
+    "verificar": "node verificar.js",
+    "build:frontend": "cd frontend && npm run build",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm install && npm run install:frontend",
+    "dev:frontend": "cd frontend && npm run dev",
+    "prod": "npm run build:frontend && node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": [
+    "horarios",
+    "instituto",
+    "scheduler",
+    "optimization"
+  ],
+  "author": "Organizador de Horarios",
+  "license": "MIT",
+  "description": "Sistema de gestión y generación automática de horarios escolares",
   "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
     "javascript-lp-solver": "^0.4.24"
   }
 }

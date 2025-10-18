@@ -1,0 +1,71 @@
+{
+  "asignaturas": [
+    { "id": "MAT101", "nombre": "Matemáticas I", "profesor": "PROF001" },
+    { "id": "FIS102", "nombre": "Física", "profesor": "PROF002" },
+    { "id": "HIST103", "nombre": "Historia", "profesor": "PROF003" },
+    { "id": "LIT104", "nombre": "Literatura", "profesor": "PROF004" },
+    { "id": "ING105", "nombre": "Inglés", "profesor": "PROF005" },
+    { "id": "QUIM106", "nombre": "Química", "profesor": "PROF006" },
+    { "id": "BIO107", "nombre": "Biología", "profesor": "PROF007" },
+    { "id": "ED_FIS108", "nombre": "Educación Física", "profesor": "PROF008" },
+    { "id": "ART109", "nombre": "Artes", "profesor": "PROF009" },
+    { "id": "INFO110", "nombre": "Informática", "profesor": "PROF010" }
+  ],
+  "profesores": [
+    { "id": "PROF001", "nombre": "Carlos García", "noDisponible": [0, 5] },
+    { "id": "PROF002", "nombre": "María López", "noDisponible": [] },
+    { "id": "PROF003", "nombre": "Juan Martínez", "noDisponible": [3] },
+    { "id": "PROF004", "nombre": "Ana Rodríguez", "noDisponible": [1] },
+    { "id": "PROF005", "nombre": "Pedro Sánchez", "noDisponible": [] },
+    { "id": "PROF006", "nombre": "Laura González", "noDisponible": [4] },
+    { "id": "PROF007", "nombre": "David Fernández", "noDisponible": [] },
+    { "id": "PROF008", "nombre": "Carmen Díaz", "noDisponible": [0, 1] },
+    { "id": "PROF009", "nombre": "Miguel Torres", "noDisponible": [5] },
+    { "id": "PROF010", "nombre": "Isabel Ruiz", "noDisponible": [2, 3] }
+  ],
+  "grupos": [
+    {
+      "id": "1A",
+      "tamano": 28,
+      "asignaturas": ["MAT101", "FIS102", "HIST103", "LIT104", "ING105"]
+    },
+    {
+      "id": "1B",
+      "tamano": 26,
+      "asignaturas": ["MAT101", "FIS102", "HIST103", "LIT104", "ING105"]
+    },
+    {
+      "id": "2A",
+      "tamano": 30,
+      "asignaturas": ["MAT101", "QUIM106", "BIO107", "ED_FIS108", "ING105"]
+    },
+    {
+      "id": "2B",
+      "tamano": 29,
+      "asignaturas": ["MAT101", "QUIM106", "BIO107", "ED_FIS108", "ING105"]
+    },
+    {
+      "id": "3A",
+      "tamano": 32,
+      "asignaturas": ["ART109", "INFO110", "LIT104", "HIST103", "ING105"]
+    },
+    {
+      "id": "3B",
+      "tamano": 27,
+      "asignaturas": ["ART109", "INFO110", "LIT104", "HIST103", "ING105"]
+    }
+  ],
+  "aulas": [
+    { "id": "A101", "capacidad": 35 },
+    { "id": "A102", "capacidad": 30 },
+    { "id": "A103", "capacidad": 32 },
+    { "id": "B201", "capacidad": 28 },
+    { "id": "B202", "capacidad": 30 },
+    { "id": "LAB1", "capacidad": 25 },
+    { "id": "LAB2", "capacidad": 25 },
+    { "id": "GYM", "capacidad": 50 },
+    { "id": "ART_ROOM", "capacidad": 20 },
+    { "id": "COMP_LAB", "capacidad": 30 }
+  ],
+  "horas": [0, 1, 2, 3, 4, 5]
+}
