@@ -1,0 +1,22 @@
+{
+    "asignaturas": [
+      { "id": "Mates", "nombre": "Matemáticas", "profesor": "T_Mates" },
+      { "id": "Hist",  "nombre": "Historia", "profesor": "T_Hist" },
+      { "id": "Fis",   "nombre": "Física", "profesor": "T_Fis" }
+    ],
+    "profesores": [
+      { "id": "T_Mates", "nombre": "Profe Matemáticas", "noDisponible": [5] },
+      { "id": "T_Hist",  "nombre": "Profe Historia", "noDisponible": [] },
+      { "id": "T_Fis",   "nombre": "Profe Física", "noDisponible": [0] }
+    ],
+    "grupos": [
+      { "id": "2A", "tamano": 28, "asignaturas": ["Mates", "Hist", "Fis"] },
+      { "id": "2B", "tamano": 26, "asignaturas": ["Mates", "Hist", "Fis"] }
+    ],
+    "aulas": [
+      { "id": "A1", "capacidad": 30 },
+      { "id": "A2", "capacidad": 25 }
+    ],
+    "horas": [0, 1, 2, 3, 4, 5]
+  }
+  
